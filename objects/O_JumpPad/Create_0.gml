@@ -1,1 +1,2 @@
-dir = 0; 
+dir = image_angle;
+count=-32;
