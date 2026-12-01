@@ -109,27 +109,78 @@ function Game_Text(_TextID)
 		
 		#region Region 1 Dialouge
 		
-		case "Terminal Maintenence Room Unlock Door" :
+		case "Maintenence Door Locked" :
+			Text_SCR("* You push the button...")
+			Text_SCR("* The door seems to be locked.")
+			break;
+		case "Terminal Maintenence Habitation" :
 		if !array_get(global.SeenTextArray,0)
 		{
-			Text_SCR("Alert: Severe plasma storms across the surface have caused '18' failures across '6' sectors within the Theta Facility.")
-			Text_SCR("Repairs are needed in the following sectors: 'Habitation', 'Production', 'Storage', 'Agriculture', 'Power', 'Computation'.")
-			Text_SCR("Error: Unable to open maintenence tunnel routes, tunnel exits will need to be manually activated from within the sectors")
-			Text_SCR("Emergency door into 'Habitation' remains accessible, unlocking door now...")
-			Text_SCR("Door Unlocked. Warning: 'Habitation' light failure. 'Habitation' door locks failure. 'Habitation' security failure")
-			Text_SCR("'Habitation' failures must be resolved before proceeding to other sectors in need of repair. Good luck, 'Name Not In Database'.")
+			Text_SCR("Alert: Severe plasma storms across the surface have caused 18 failures across 6 sectors within the Theta Facility.","Terminal Green")
+			Text_SCR("Repairs are needed in the following sectors: Habitation, Production, Storage, Agriculture, Power, Computation.","Terminal Green")
+			Text_SCR("Error: Unable to open maintenence tunnel routes, tunnel exits will need to be manually activated from within the sectors","Terminal Green")
+			Text_SCR("Emergency door into Habitation remains accessible, unlocking door now...","Terminal Green")
+			array_set(global.OpenedDoorsArray,0,1)
+			Text_SCR("Door Unlocked. Warning: Habitation light failure. Habitation door locks failure. Habitation security failure","Terminal Green")
+			Text_SCR("Habitation failures must be resolved before proceeding to other sectors in need of repair. Good luck, Name Not In Database.","Terminal Green")
 			array_set(global.SeenTextArray,0,1)
+			
 		}
 		else
 		{
 			var _FailuresLeft = 0
-			for (var i = 0; i < 3; ++i) {
+			for (var i = 0; i < 3; ++i) 
+			{
 			    if !array_get(global.ClearedPuzzlesArea1Array,i) {_FailuresLeft++}
 			}
-			Text_SCR(string_concat("'Habitation' sector failures remaining: '",string(_FailuresLeft), "'"))
+			Text_SCR(string_concat("Habitation sector failures remaining: ",string(_FailuresLeft)),"Terminal Green")
 		}
 			break;
+			
+		case "To Habitation Lights Out" :
+			Text_SCR("* ! The lights went out...")
+			Text_SCR("* Until the lights are restored you'll have to rely on the limited light from your headlamp to make repairs.")
+			break;
 		
+		case "Door Locked" :
+			Text_SCR("* You push the button...")
+			Text_SCR("* The button is not recieving power, and thus the door cannot open.")
+			break;
+			
+		case "Habitation Locked Door NPC 1" :
+			if !array_get(global.SeenTextArray,1)
+			{
+				Text_SCR("* You knock hard on the door. You hear a voice from the other side call out.")
+				Text_SCR("H- Hello? Who's there!")
+					Option_SCR("Maintenence","HabNPC1 Dialouge Option 1")
+					Option_SCR("Jude","HabNPC1 Dialouge Option 2")
+			}
+			else
+			{
+				if !global.IntroducedJudeToHabNPC1 {Text_SCR("Please be quick.")}
+				else {Text_SCR("Please be quick Jude.")}
+				
+			}
+			break;
+			
+		case "HabNPC1 Dialouge Option 1" :
+			Text_SCR("Maintenence, I'm here to fix the failures caused by the plasma storms on the surface.", "Jude")
+			Text_SCR("Please be quick, I hate being in the dark! I keep hearing something scuttering about in here and it's freaking me out!")
+			Text_SCR("* Once power is restored you can use this elevator to continue forward to the next area.")
+			array_set(global.OpenedDoorsArray,1,1)
+			global.IntroducedJudeToHabNPC1 = 0
+			array_set(global.SeenTextArray,1,1)
+			break;
+			
+		case "HabNPC1 Dialouge Option 2" :
+			Text_SCR("Jude, I'm here to fix the failures caused by the plasma storms on the surface.", "Jude Smile")
+			Text_SCR("Please be quick Jude, I hate being in the dark! I keep hearing something scuttering about in here and it's freaking me out!")
+			Text_SCR("* Once power is restored you can use this elevator to continue forward to the next area.")
+			Text_SCR("The lights will be back on in no time, I promise.", "Jude")
+			array_set(global.OpenedDoorsArray,1,1)
+			global.IntroducedJudeToHabNPC1 = 1
+			array_set(global.SeenTextArray,1,1)
+			break;
 		#endregion Region 1 Dialouge
 	}
 }

@@ -91,7 +91,15 @@ function Text_SCR(_Text)
 			//---------ERROR--------------//
 			case "ERROR":
 			SpeakerSprite[PageNumber] = noone;
-			TextboxSprite[PageNumber] = S_MenuBoxError;
+			TextboxSprite[PageNumber] = S_MenuBoxRed;
+			Sound[PageNumber] = SND_TextBlip3;
+			Pitch[PageNumber] = 1;
+				break;
+				
+				//---------Terminal Green--------------//
+			case "Terminal Green":
+			SpeakerSprite[PageNumber] = noone;
+			TextboxSprite[PageNumber] = S_MenuBoxGreen;
 			Sound[PageNumber] = SND_TextBlip3;
 			Pitch[PageNumber] = 1;
 				break;
@@ -99,17 +107,17 @@ function Text_SCR(_Text)
 			//---------JUDE--------------//
 			#region JUDE
 			case "Jude":
-			SpeakerSprite[PageNumber] = S_JudeTalk; 
-			TextboxSprite[PageNumber] = S_MenuBoxJude;
+			SpeakerSprite[PageNumber] = S_PlayerTalk; 
+			TextboxSprite[PageNumber] = S_MenuBoxPurple;
 			Sound[PageNumber] = SND_TextBlip //SNDJudeVoiceBlip
-			Pitch[PageNumber] = 1
+			Pitch[PageNumber] = .8
 				break;
 				
-			case "Jude Pitch Down":
-			SpeakerSprite[PageNumber] = S_JudeTalk; 
-			TextboxSprite[PageNumber] = S_MenuBoxJude;
+			case "Jude Smile":
+			SpeakerSprite[PageNumber] = S_PlayerTalkSmile; 
+			TextboxSprite[PageNumber] = S_MenuBoxPurple;
 			Sound[PageNumber] = SND_TextBlip //SNDJudeVoiceBlip
-			Pitch[PageNumber] = .9
+			Pitch[PageNumber] = .8
 				break;
 			#endregion JUDE
 	
@@ -137,7 +145,7 @@ function Option_SCR(_Option, _LinkID)
 /// @param TextID
 function Create_Textbox(_TextID)
 {
-	with (instance_create_depth(0, 0, -99999, O_Textbox))
+	with (instance_create_depth(0, 0, -99, O_Textbox))
 	{
 		Game_Text(_TextID)
 	}

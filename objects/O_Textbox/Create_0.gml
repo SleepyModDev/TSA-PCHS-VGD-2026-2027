@@ -1,11 +1,11 @@
 depth = -99999;
 
 //textbox parameters
-TextboxWidth = 620/2;
-TextboxHeight = 160/2;
+TextboxWidth = 320;
+TextboxHeight = 80;
 Border = 8;
-Space = 24/2;
-LineWidth = TextboxWidth - Border*4/2;
+Space = 16;
+LineWidth = TextboxWidth - Border*2.6;
 
 TextboxSprite[0] = S_MenuBoxBlack;
 TextboxImage = 0;
@@ -41,3 +41,12 @@ Set_Defaults_For_text();
 LastFreeSpace = 0;
 TextPauseTimer = 0;
 TextPauseTime = 16;
+
+
+application_surface_draw_enable(false);
+
+var _Camera = view_get_camera(0)
+var _CamHeight = 270;
+var _CamWidth = 480;
+
+TextSurface = surface_create(_CamWidth, _CamHeight);

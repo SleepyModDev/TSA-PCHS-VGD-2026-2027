@@ -26,7 +26,7 @@
   "origin":7,
   "parent":{
     "name":"Collision",
-    "path":"folders/Objects O_ and Sprites S_/Collision.yy",
+    "path":"folders/Objects O_ and Sprites S_/Controllers/Collision.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

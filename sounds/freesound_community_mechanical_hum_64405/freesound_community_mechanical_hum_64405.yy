@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"freesound_community_mechanical_hum_64405",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":31.92,
+  "exportDir":"",
+  "name":"freesound_community_mechanical_hum_64405",
+  "parent":{
+    "name":"Ambience",
+    "path":"folders/Audio [music and sounds]/Ambience.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"freesound_community_mechanical_hum_64405.mp3",
+  "volume":0.25,
+}
