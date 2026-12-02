@@ -3,6 +3,7 @@ var player = instance_find(O_PlayerOverworld , 0);
 if(!player.jumping)if(place_meeting(x,y, player)){
 	player.jumping = true;
 	player.jumped = id;
+	count = -32
 }
 
 if(player.jumping && player.jumped == id){

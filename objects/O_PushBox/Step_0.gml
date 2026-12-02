@@ -39,7 +39,7 @@ for(var i = 0; i < array_length(usedCollisions); i++){
 		with(secondCol)if(place_meeting(x+32,y,usedCol)){
 			Parent.rightLocked = true;
 			Parent.lastMoveX = 32;
-			while(place_meeting(x+Parent.lastMoveX,y,usedCol)){
+			while(lastMoveX > 0 &&place_meeting(x+Parent.lastMoveX,y,usedCol)){
 				Parent.lastMoveX--;	
 			}
 			show_debug_message(Parent.lastMoveX);
@@ -47,21 +47,21 @@ for(var i = 0; i < array_length(usedCollisions); i++){
 		with(secondCol)if(place_meeting(x-32,y,usedCol)){
 			Parent.leftLocked = true;
 			Parent.lastMoveX = 32;
-			while(place_meeting(x - Parent.lastMoveX,y,usedCol)){
+			while(lastMoveX > 0 &&place_meeting(x - Parent.lastMoveX,y,usedCol)){
 				Parent.lastMoveX--;	
 			}
 		}
 		with(secondCol)if(place_meeting(x,y-32,usedCol)){
 			Parent.upLocked = true;
 			Parent.lastMoveY = 32;
-			while(place_meeting(x, y - Parent.lastMoveY,usedCol)){
+			while(lastMoveY > 0 &&place_meeting(x, y - Parent.lastMoveY,usedCol)){
 				Parent.lastMoveY--;	
 			}
 		}
 		with(secondCol)if(place_meeting(x,y+32,usedCol)){
 			Parent.downLocked = true;
 			Parent.lastMoveY = 32;
-			while(place_meeting(x, y + Parent.lastMoveY,usedCol)){
+			while(lastMoveY > 0 &&place_meeting(x, y + Parent.lastMoveY,usedCol)){
 				Parent.lastMoveY--;	
 			}
 		}
@@ -105,7 +105,7 @@ with(PlayerCol){
 		}
 	}else{
 		if(BoxCol.nextposX != BoxCol.x){
-			BoxCol.x = BoxCol.x + BoxCol.lastMoveX*sign(BoxCol.nextposY - BoxCol.x);	
+			BoxCol.x = BoxCol.x + BoxCol.lastMoveX*sign(BoxCol.nextposX - BoxCol.x);	
 		}
 	}
 	if(BoxCol.lastMoveY>=4){
