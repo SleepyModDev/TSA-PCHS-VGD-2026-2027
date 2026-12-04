@@ -1,4 +1,4 @@
-TargetX = 48;
-TargetY = 192;
-TargetRoom = RM_JumpTest;
+TargetRoom = RM_MaintenenceOffice02;
+TargetX = 256;
+TargetY =944;
 Collided = 0;
