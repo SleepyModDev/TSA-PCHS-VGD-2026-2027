@@ -1,4 +1,4 @@
-#region Enemy Animation
+/*#region Enemy Animation
 	
 	switch EnemyCount
 	{
@@ -70,4 +70,4 @@
 		break;
 		}
 	}
-#endregion Enemy Animation
+#endregion Enemy Animation*/

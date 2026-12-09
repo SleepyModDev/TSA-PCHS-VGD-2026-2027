@@ -1,4 +1,4 @@
-global.PlayerWasAtX = O_PlayerOverworld.x
+/*global.PlayerWasAtX = O_PlayerOverworld.x
 global.PlayerWasAtY = O_PlayerOverworld.y
 global.PlayerWasAtRoom = room
 
@@ -25,4 +25,4 @@ enum EnemyStates
 	Idle,
 	Attack,
 	Down,
-}
+}*/
