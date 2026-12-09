@@ -9,7 +9,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Collision",
-    "path":"folders/Objects O_ and Sprites S_/Collision.yy",
+    "path":"folders/Objects O_ and Sprites S_/Controllers/Collision.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -34,5 +34,5 @@
     "path":"sprites/S_WallCollision/S_WallCollision.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }

@@ -5,6 +5,7 @@
   "bbox_bottom":63,
   "bbox_left":0,
   "bbox_right":63,
+
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -25,15 +26,19 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
+
     "name":"Effects",
     "path":"folders/Objects O_ and Sprites S_/Controllers/LightingSystem/Sprites/Effects.yy",
+
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
+
     "%Name":"S_Light01",
+
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +62,9 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
+
     "name":"S_Light01",
+
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +76,10 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"81ff5361-b644-4afb-b07a-54c56bf05937","path":"sprites/S_Light01/S_Light01.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"614e38c7-dc2a-4801-b848-cb29501ab376","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +95,7 @@
   },
   "type":0,
   "VTile":false,
+
   "width":64,
+
 }

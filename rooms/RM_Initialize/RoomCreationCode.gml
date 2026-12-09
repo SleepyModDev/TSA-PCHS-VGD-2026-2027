@@ -1,1 +1,2 @@
-room_goto(RM_MaintenenceOffice01)
+show_debug_log(true);
+room_goto(RM_StartScreen);
