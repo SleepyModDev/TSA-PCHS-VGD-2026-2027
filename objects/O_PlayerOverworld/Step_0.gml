@@ -31,3 +31,4 @@ if (!global.FreezePlayer && !jumping) {Player_Free()} // player state (add state
 	
 	PreviousSprite = sprite_index
 	depth = -y
+	if(global.fell)SCR_CHECKPOINTFALL();

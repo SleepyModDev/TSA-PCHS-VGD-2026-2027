@@ -10,10 +10,15 @@ if(place_meeting(x,y, O_PushBox)){
 	}
 }
 var player = instance_find(O_PlayerOverworld , 0);
-if(player.bbox_left >= bbox_left && 
+if(!player.jumping)if(player.bbox_left >= bbox_left && 
 	player.bbox_right <= bbox_right && 
     player.bbox_top >= bbox_top && 
 	player.bbox_bottom <= bbox_bottom){
-	//if player is entirely within this collision mask kill the player. donno how you are gonna implement the kill player so you get to code this part!!!!!!!! yay!!!!!!
-	show_debug_message("you died sux2suc");
+	if(!global.onPlatform){
+		//create falling animation within O_PlayerOverworld
+		global.falling = true;
+		call_later(0.5, time_source_units_seconds, function() {
+			instance_create_layer(0,0,"Controllers",O_FadeToBl);
+		});
+	}
 }

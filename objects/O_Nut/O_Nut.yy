@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"zoom",
+  "%Name":"O_Nut",
   "eventList":[],
   "managed":true,
-  "name":"zoom",
+  "name":"O_Nut",
   "overriddenProperties":[],
   "parent":{
-    "name":"MiniGames",
-    "path":"folders/Objects O_ and Sprites S_/Battle/MiniGames.yy",
+    "name":"wrench",
+    "path":"folders/Objects O_ and Sprites S_/Battle/MiniGames/wrench.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -27,10 +27,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"S_zoom",
-    "path":"sprites/S_zoom/S_zoom.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }

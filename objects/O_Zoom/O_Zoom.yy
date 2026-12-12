@@ -1,12 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"O_BattleButton",
+  "%Name":"O_Zoom",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"O_BattleButton",
+  "name":"O_Zoom",
   "overriddenProperties":[],
   "parent":{
     "name":"Battle",
@@ -31,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_BattleMenuButtons",
-    "path":"sprites/S_BattleMenuButtons/S_BattleMenuButtons.yy",
+    "name":"S_zoom",
+    "path":"sprites/S_zoom/S_zoom.yy",
   },
   "spriteMaskId":null,
   "visible":true,

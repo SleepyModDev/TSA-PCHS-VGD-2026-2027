@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"SCR_Battle",
+  "%Name":"SCR_BattleStart",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"SCR_Battle",
+  "name":"SCR_BattleStart",
   "parent":{
     "name":"Scripts SCR_",
     "path":"folders/Scripts SCR_.yy",

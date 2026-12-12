@@ -7,7 +7,9 @@ global.MasterVol = 100;
 global.DisablePlayerMovement = false;
 global.DisplayDebugInfo = false;
 global.FreezePlayer = false;
-
+global.falling = false;
+global.onPlatform = false;
+global.fell=false;
 //prepare various other vars
 QuitTime = 180;
 QuitTimer = 0;

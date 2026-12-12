@@ -21,4 +21,8 @@ function Get_Controls()
 	KeySkipHold = noone //set if needed
 	
 	KeyDebugHeld = keyboard_check(vk_f4);
+	
+	KeyOnePressed = keyboard_check(ord("1"));
+	KeyTwoPressed = keyboard_check(ord("2"));
+	KeyThreePressed = keyboard_check(ord("3"));
 }
