@@ -1,8 +1,7 @@
-if(!global.falling){
+
 room_goto(global.RespawnRoom)
 x = global.RespawnX
 y = global.RespawnY
-}
 
 //save progress
 	//seen text

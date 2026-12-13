@@ -15,10 +15,12 @@ if(!player.jumping)if(player.bbox_left >= bbox_left &&
     player.bbox_top >= bbox_top && 
 	player.bbox_bottom <= bbox_bottom){
 	if(!global.onPlatform){
-		//create falling animation within O_PlayerOverworld
+		player.image_alpha = 0;
 		global.falling = true;
 		call_later(0.5, time_source_units_seconds, function() {
-			instance_create_layer(0,0,"Controllers",O_FadeToBl);
+			if(!global.fell){
+				var fade =instance_create_layer(0,0,"Controllers",O_FadeToBl);
+			}
 		});
 	}
 }

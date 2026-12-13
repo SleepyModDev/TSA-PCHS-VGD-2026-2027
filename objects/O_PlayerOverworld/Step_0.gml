@@ -2,7 +2,7 @@ Get_Controls() // get controls
 
 if instance_exists(O_Textbox) or instance_exists(O_Warp) or instance_exists(O_SoundPlayer) {global.FreezePlayer = true} else {global.FreezePlayer = false}
 
-if (!global.FreezePlayer && !jumping) {Player_Free()} // player state (add state machine later if needed)
+if(!global.falling)if (!global.FreezePlayer && !jumping) {Player_Free()} // player state (add state machine later if needed)
 
 //check if moved (used for animation control)
 	if PrevX != x && !global.FreezePlayer {MovedX = true}
@@ -31,4 +31,12 @@ if (!global.FreezePlayer && !jumping) {Player_Free()} // player state (add state
 	
 	PreviousSprite = sprite_index
 	depth = -y
-	if(global.fell)SCR_CHECKPOINTFALL();
+	if(global.fell){
+		x=global.LastSafeSpotX;
+		y=global.LastSafeSpotY;
+		if(!instance_exists(O_FadeToBl)){
+			image_alpha = 1;
+			global.fell = false;
+			global.falling = false;
+		}
+	}
