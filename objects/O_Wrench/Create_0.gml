@@ -1,1 +1,0 @@
-crookedNut = random(3);

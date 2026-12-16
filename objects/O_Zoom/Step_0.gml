@@ -9,6 +9,9 @@ if(angle > 0){
 }
 if(angle <=0 && Size >= 2.5){
 	call_later(0.25, time_source_units_seconds, function() {
-		room_goto(instance_find(O_Battle,0).nextRoom);
+		if(room != instance_find(O_Battle,0).nextRoom){
+			room_goto(instance_find(O_Battle,0).nextRoom);
+			instance_destroy();
+		}
 	});
 }

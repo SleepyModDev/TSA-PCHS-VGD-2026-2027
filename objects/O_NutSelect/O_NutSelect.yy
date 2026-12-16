@@ -1,13 +1,12 @@
 {
   "$GMObject":"",
-  "%Name":"O_Wrench",
+  "%Name":"O_NutSelect",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":1,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"O_Wrench",
+  "name":"O_NutSelect",
   "overriddenProperties":[],
   "parent":{
     "name":"wrench",
@@ -32,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_Wrench",
-    "path":"sprites/S_Wrench/S_Wrench.yy",
+    "name":"S_NutSelect",
+    "path":"sprites/S_NutSelect/S_NutSelect.yy",
   },
   "spriteMaskId":null,
   "visible":true,

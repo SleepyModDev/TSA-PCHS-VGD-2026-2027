@@ -9,8 +9,8 @@
   "name":"O_PlayerBattle",
   "overriddenProperties":[],
   "parent":{
-    "name":"Battle",
-    "path":"folders/Objects O_ and Sprites S_/Battle.yy",
+    "name":"old",
+    "path":"folders/Objects O_ and Sprites S_/Battle/old.yy",
   },
   "parentObjectId":null,
   "persistent":false,
