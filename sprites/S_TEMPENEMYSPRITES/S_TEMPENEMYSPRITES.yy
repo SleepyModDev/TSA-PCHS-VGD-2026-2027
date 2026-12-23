@@ -29,8 +29,8 @@
   "nineSlice":null,
   "origin":7,
   "parent":{
-    "name":"Battle",
-    "path":"folders/Objects O_ and Sprites S_/Battle.yy",
+    "name":"old",
+    "path":"folders/Objects O_ and Sprites S_/Battle/old.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

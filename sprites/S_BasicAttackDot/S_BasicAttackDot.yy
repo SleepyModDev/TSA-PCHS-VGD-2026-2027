@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"Attacks",
-    "path":"folders/Objects O_ and Sprites S_/Battle/Attacks.yy",
+    "path":"folders/Objects O_ and Sprites S_/Battle/old/Attacks.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

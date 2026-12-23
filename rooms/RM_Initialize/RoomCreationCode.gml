@@ -1,2 +1,2 @@
 show_debug_log(true);
-room_goto(RM_StartScreen);
+room_goto(RM_JumpPuzzle01);

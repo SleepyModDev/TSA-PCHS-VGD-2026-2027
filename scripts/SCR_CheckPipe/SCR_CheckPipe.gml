@@ -6,6 +6,7 @@ for(var i = 0; i<array_length(PipeListArray); i++)
 	if (layer_get_element_type(PipeListArray[i]) == layerelementtype_instance) {
         array_push(pipes, layer_instance_get_instance(PipeListArray[i]));
     }
+	
 }
 var pipetype;
 function checkNext(NextPD, pArray, ArrayID)

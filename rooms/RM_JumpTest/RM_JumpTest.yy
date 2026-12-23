@@ -6,14 +6,13 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_18499241","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
+    {"name":"inst_6446F9E8","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
     {"name":"inst_30E032ED","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
     {"name":"inst_51E63FA5","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
     {"name":"inst_1E9DCC84","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
     {"name":"inst_5B01E7E0","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
     {"name":"inst_54243CD9","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
     {"name":"inst_10ECE737","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
-    {"name":"inst_6446F9E8","path":"rooms/RM_JumpTest/RM_JumpTest.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -29,9 +28,7 @@
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_6446F9E8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6446F9E8","objectId":{"name":"O_PlayerOverworld","path":"objects/O_PlayerOverworld/O_PlayerOverworld.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":64.0,"y":160.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRInstanceLayer":"","%Name":"Pit","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_18499241","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_18499241","objectId":{"name":"O_Pit","path":"objects/O_Pit/O_Pit.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":7.0,"x":320.0,"y":256.0,},
-      ],"layers":[],"name":"Pit","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRInstanceLayer":"","%Name":"Pit","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"Pit","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"TileSetLayer1","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"TileSetLayer1","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":24,"SerialiseWidth":43,"TileCompressedData":[
           -163,14,6,4,14,4,14,14,4,-45,14,1,4,-38,14,-3,4,2,14,4,-34,14,5,4,14,4,14,14,-4,4,-24,14,1,4,-6,14,1,
           4,-4,14,-2,4,1,14,-4,4,-29,14,-2,4,-4,14,-2,4,1,14,-5,4,-26,14,2,4,14,-3,4,-3,14,1,4,-5,14,-3,4,-26,
