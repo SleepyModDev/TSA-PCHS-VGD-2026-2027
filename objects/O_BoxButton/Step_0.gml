@@ -1,3 +1,3 @@
-if(place_meeting(x,y, O_PushBox)){
-//Execute custom code depending on puzzle
+if(puzzleRequest = 1){
+	SCR_BoxButton01();
 }

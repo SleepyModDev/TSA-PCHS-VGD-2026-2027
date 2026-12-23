@@ -1,7 +1,7 @@
 {
   "$GMSprite":"v2",
   "%Name":"S_JumpPad",
-  "bboxMode":0,
+  "bboxMode":1,
   "bbox_bottom":31,
   "bbox_left":0,
   "bbox_right":31,
@@ -23,7 +23,7 @@
   ],
   "name":"S_JumpPad",
   "nineSlice":null,
-  "origin":7,
+  "origin":4,
   "parent":{
     "name":"Jump Puzzle",
     "path":"folders/Objects O_ and Sprites S_/Puzzles/Jump Puzzle.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":16,
-    "yorigin":32,
+    "yorigin":16,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

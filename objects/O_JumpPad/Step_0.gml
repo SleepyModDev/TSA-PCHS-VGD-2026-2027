@@ -1,9 +1,12 @@
 
 var player = instance_find(O_PlayerOverworld , 0);
 if(!player.jumping)if(place_meeting(x,y, player)){
+	global.onPlatform = true;
 	player.jumping = true;
 	player.jumped = id;
 	count = -32
+}else if(!place_meeting(x,y, player)){
+	global.onPlatform = false;
 }
 
 if(player.jumping && player.jumped == id){
@@ -11,8 +14,22 @@ if(player.jumping && player.jumped == id){
 		count = -32;
 		player.jumping = false;	
 	}else{
-		player.x += 2*cos(((dir+90) * pi)/180);
-		player.y -= 2*sin(((dir+90) * pi)/180) - (count /8);
+		player.movedir = dir;
+		player.jmpCnt = count;
+		with(player){
+			if(!place_meeting(x + (2.125*cos(((movedir+90) * pi)/180)), y, O_WallCollision)){
+				x += 2.125*cos(((movedir+90) * pi)/180);
+			}else{
+				do x=x+sign(2.125*cos(((movedir+90) * pi)/180)); until place_meeting(x, y, O_WallCollision)
+				x=x-sign(2.125*cos(((movedir+90) * pi)/180))
+			}
+			if(!place_meeting(x, y - (2.125*sin(((movedir+90) * pi)/180) - (jmpCnt /8)), O_WallCollision)){
+				y -= 2.125*sin(((movedir+90) * pi)/180) - (jmpCnt /8);
+			}else{
+				do y=y-sign(2.125*sin(((movedir+90) * pi)/180) - (jmpCnt /8)); until place_meeting(x, y, O_WallCollision)
+				y=y+sign(2.125*sin(((movedir+90) * pi)/180) - (jmpCnt /8))
+			}
+		}
 		count++;
 	}
 }
