@@ -1,2 +1,2 @@
 show_debug_log(true);
-room_goto(RM_JumpPuzzle01);
+room_goto(RM_BoxTest);

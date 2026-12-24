@@ -10,6 +10,7 @@ global.FreezePlayer = false;
 global.falling = false;
 global.onPlatform = false;
 global.fell=false;
+global.ControlCannon=false;
 //prepare various other vars
 QuitTime = 180;
 QuitTimer = 0;

@@ -35,6 +35,7 @@ lastMoveX = 32;
 lastMoveY = 32;
 for(var i = 0; i < array_length(usedCollisions); i++){
 	if(usedCollisions[i].object_index == O_WallCollision && usedCollisions[i] != newCol){
+		if(!usedCollisions[i].boxPermiable){
 		secondCol.usedCol = usedCollisions[i];
 		with(secondCol)if(place_meeting(x+32,y,usedCol)){
 			Parent.rightLocked = true;
@@ -67,17 +68,18 @@ for(var i = 0; i < array_length(usedCollisions); i++){
 		}
 	}
 }
+}
 with(PlayerCol){
 	Get_Controls();
 	if(place_meeting(x,y, newCol)){
 		if(BoxCol.nextposX == BoxCol.x){
 			if(KeySelectPressed){
-				if(Player.FaceDir == 0){
+				if(Player.bbox_right <= newCol.bbox_left){
 					if(!BoxCol.rightLocked){
 						BoxCol.nextposX = BoxCol.x + 32;
 					}else BoxCol.nextposX = BoxCol.x + BoxCol.lastMoveX;
 				}
-				if(Player.FaceDir == 2){
+				if(Player.bbox_left >= newCol.bbox_right){
 					if(!BoxCol.leftLocked){
 						BoxCol.nextposX = BoxCol.x - 32;
 					}else BoxCol.nextposX = BoxCol.x - BoxCol.lastMoveX;
@@ -86,12 +88,12 @@ with(PlayerCol){
 		}
 		if(BoxCol.nextposY == BoxCol.y){
 			if(KeySelectPressed){
-				if(Player.FaceDir == 1){
+				if(Player.bbox_top >= newCol.bbox_bottom){
 					if(!BoxCol.upLocked){
 						BoxCol.nextposY = BoxCol.y - 32;
 					}else BoxCol.nextposY = BoxCol.y - BoxCol.lastMoveY;
 				}
-				if(Player.FaceDir == 3){
+				if(Player.bbox_bottom <= newCol.bbox_top){
 					if(!BoxCol.downLocked){
 						BoxCol.nextposY = BoxCol.y + 32;
 					}else BoxCol.nextposY = BoxCol.y + BoxCol.lastMoveY;
