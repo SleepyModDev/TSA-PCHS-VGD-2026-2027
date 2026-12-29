@@ -1,7 +1,13 @@
 Get_Controls() // get controls
 
 if instance_exists(O_Textbox) or instance_exists(O_Warp) or instance_exists(O_SoundPlayer) {global.FreezePlayer = true} else {global.FreezePlayer = false}
-
+if(instance_exists(O_DummyBox)){
+	if(place_meeting(x,y, O_DummyBox)){
+		onBox = true;
+	}else{
+		onBox = false;	
+	}
+}
 if(!global.falling)if(!global.ControlCannon)if (!global.FreezePlayer && !jumping) {Player_Free()} // player state (add state machine later if needed)
 
 //check if moved (used for animation control)

@@ -4,6 +4,11 @@ if(newCol == 1){
 	newCol.image_yscale = 0.5;
 	newCol.Parent = id;
 }
+if(instance_exists(O_DummyBox))if(place_meeting(x,y,O_DummyBox)){
+	onBox = true;	
+}else{
+	onBox = false;
+}
 var PlayerCol;
 if(!instance_exists(O_PlayerSecondaryCollision)){
 	PlayerCol = instance_create_layer(0,0, "Collision", O_PlayerSecondaryCollision);

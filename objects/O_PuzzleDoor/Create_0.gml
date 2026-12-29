@@ -1,0 +1,1 @@
+doorCol = noone;

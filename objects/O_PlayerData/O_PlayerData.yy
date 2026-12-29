@@ -8,8 +8,8 @@
   "name":"O_PlayerData",
   "overriddenProperties":[],
   "parent":{
-    "name":"Controllers",
-    "path":"folders/Objects O_ and Sprites S_/Controllers.yy",
+    "name":"main menu obj and sprites",
+    "path":"folders/Objects O_ and Sprites S_/main menu obj and sprites.yy",
   },
   "parentObjectId":null,
   "persistent":false,

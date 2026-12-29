@@ -1,3 +1,5 @@
+btype = 0;
+onBox = false;
 newCol = 1;
 secondCol = 1;
 leftLocked = false;

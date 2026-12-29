@@ -1,16 +1,24 @@
 if(place_meeting(x,y, O_PushBox)){
-	if(numofboxes < boxCounter){
+	if(0==0){
 		var box = instance_place(x,y, O_PushBox);
-		numofboxes++;	
-		instance_destroy(box.newCol);
-		instance_destroy(box.secondCol);
-		instance_destroy(box);
-		var dumbox = instance_create_layer(x,y,"Box_Items",O_DummyBox);
-		instance_destroy();
+		if(box.bbox_left >= bbox_left && 
+		box.bbox_right <= bbox_right && 
+	 box.bbox_top >= bbox_top && 
+		box.bbox_bottom <= bbox_bottom){
+			if(!box.onBox){	
+				if(box.btype == 1){
+					var dumbox = instance_create_layer(box.x,box.y,"Box_Items",O_DummyBox);
+				}
+				numofboxes++;
+				instance_destroy(box.newCol);
+				instance_destroy(box.secondCol);
+				instance_destroy(box);
+			}
+		}
 	}
 }
 var player = instance_find(O_PlayerOverworld , 0);
-if(!player.jumping)if(player.bbox_left >= bbox_left && 
+if(!player.jumping && !player.onBox)if(player.bbox_left >= bbox_left && 
 	player.bbox_right <= bbox_right && 
     player.bbox_top >= bbox_top && 
 	player.bbox_bottom <= bbox_bottom){

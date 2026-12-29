@@ -6,3 +6,4 @@ FaceDir = 0; //direction players facing
 PreviousSprite = sprite_index
 jumping = false;
 jumped = id;
+onBox = false;

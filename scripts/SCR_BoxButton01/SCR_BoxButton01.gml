@@ -1,7 +1,7 @@
 function SCR_BoxButton01(){
 	var player = instance_find(O_PlayerOverworld, 0);
 	var cam = instance_find(O_CameraController, 0);
-	var door = instance_find(O_PuzzleDoor, 0)
+	var door = instance_find(O_PuzzleDoor, 0);
 	if(place_meeting(x,y,player)){
 		player.jumping = false;	
 		instance_activate_object(inst_37B86946);

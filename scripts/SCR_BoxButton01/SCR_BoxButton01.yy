@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"SCR_BoxButton01",
   "parent":{
-    "name":"Puzzle Specififc",
-    "path":"folders/Scripts SCR_/Puzzle Specififc.yy",
+    "name":"Puzzle Speciffc",
+    "path":"folders/Scripts SCR_/Puzzle Speciffc.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
