@@ -2,14 +2,13 @@ function SCR_BoxButton02(){
 	var player = instance_find(O_PlayerOverworld, 0);
 	var cam = instance_find(O_CameraController, 0);
 	var door = inst_72E38F0B;
-	//784
-	//240
 	if(place_meeting(x,y,O_PushBox)){
-		global.ControlCannon = true;
-			global.FreezePlayer = true;
+		
 			if(timer == 0){
-				cam.interactingPos[0] = player.x ;
-				cam.interactingPos[1] = player.y ;
+				cam.interactingPos[0] = player.x;
+				cam.interactingPos[1] = player.y;
+				global.ControlCannon = true;
+			global.FreezePlayer = true;
 			}
 			if(timer >= 15 && timer < 45){
 					var gx = player.x -240;
@@ -43,10 +42,14 @@ function SCR_BoxButton02(){
 				cam.interactingPos[0] -= gx/30;
 				cam.interactingPos[1] -= gy/30;
 			}
-		if(timer >=145){
+		if(timer ==145){
 			global.ControlCannon = false;
 			global.FreezePlayer = false;	
 		}
 		timer++;
+	}else{
+		instance_deactivate_object(pad);
+		door.image_index = 0;
+		timer = 0;	
 	}
 }

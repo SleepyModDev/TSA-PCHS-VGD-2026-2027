@@ -1,8 +1,9 @@
 Get_Controls() // get controls
 
 if instance_exists(O_Textbox) or instance_exists(O_Warp) or instance_exists(O_SoundPlayer) {global.FreezePlayer = true} else {global.FreezePlayer = false}
-if(instance_exists(O_DummyBox)){
-	if(place_meeting(x,y, O_DummyBox)){
+
+if(instance_exists(O_tightRope) && instance_exists(O_tightRopeCorner)||instance_exists(O_DummyBox)){
+	if(place_meeting(x,y, O_tightRope)||place_meeting(x,y, O_tightRopeCorner)||place_meeting(x,y, O_DummyBox)){
 		onBox = true;
 	}else{
 		onBox = false;	

@@ -1,1 +1,1 @@
-type = 1;
+colType = 1;
