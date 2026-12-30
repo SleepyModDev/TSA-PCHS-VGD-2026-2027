@@ -1,4 +1,6 @@
-if(newCol == 1){
+if(btype == 1){
+SCR_Fade_behind_Player(0);	
+}if(newCol == 1){
 	newCol = instance_create_layer(x,y, "Collision", O_WallCollision);
 	newCol.image_xscale = 0.5;
 	newCol.image_yscale = 0.5;

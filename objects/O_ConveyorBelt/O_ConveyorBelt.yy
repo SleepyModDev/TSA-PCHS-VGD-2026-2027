@@ -1,9 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"O_TallBox",
-  "eventList":[],
+  "%Name":"O_ConveyorBelt",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"O_TallBox",
+  "name":"O_ConveyorBelt",
   "overriddenProperties":[],
   "parent":{
     "name":"Box Push Puzzle",
@@ -28,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_TallBox",
-    "path":"sprites/S_TallBox/S_TallBox.yy",
+    "name":"S_ConveyorBelt",
+    "path":"sprites/S_ConveyorBelt/S_ConveyorBelt.yy",
   },
   "spriteMaskId":null,
   "visible":true,
