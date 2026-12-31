@@ -1,5 +1,5 @@
 Get_Controls();
-if(!battleS && place_meeting(x,y,O_PlayerOverworld)){
+if(place_meeting(x,y,O_PlayerOverworld)){
 	if(KeySelectPressed){
 		battleS = true;
 	}

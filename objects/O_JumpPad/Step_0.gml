@@ -1,4 +1,4 @@
-
+Get_Controls();
 var player = instance_find(O_PlayerOverworld , 0);
 dir = image_angle;
 if(!player.jumping)if(place_meeting(x,y, player)){
@@ -6,6 +6,7 @@ if(!player.jumping)if(place_meeting(x,y, player)){
 	player.jumping = true;
 	player.jumped = id;
 	count = -32
+	
 }else if(!place_meeting(x,y, player)){
 	global.onPlatform = false;
 }

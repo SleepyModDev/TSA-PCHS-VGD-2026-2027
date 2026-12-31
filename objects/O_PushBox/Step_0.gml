@@ -6,11 +6,13 @@ SCR_Fade_behind_Player(0);
 	newCol.image_yscale = 0.5;
 	newCol.Parent = id;
 }
-if(instance_exists(O_DummyBox))if(place_meeting(x,y,O_DummyBox)){
+if(instance_exists(O_DummyBox)||instance_exists(O_ConveyorBelt))if(place_meeting(x,y,O_DummyBox) || place_meeting(x,y,O_ConveyorBelt)){
 	onBox = true;	
+	if(place_meeting(x,y,O_ConveyorBelt))y-=2;
 }else{
 	onBox = false;
 }
+
 var PlayerCol;
 if(!instance_exists(O_PlayerSecondaryCollision)){
 	PlayerCol = instance_create_layer(0,0, "Collision", O_PlayerSecondaryCollision);

@@ -2,13 +2,15 @@ Get_Controls() // get controls
 
 if instance_exists(O_Textbox) or instance_exists(O_Warp) or instance_exists(O_SoundPlayer) {global.FreezePlayer = true} else {global.FreezePlayer = false}
 
-if(instance_exists(O_tightRope) && instance_exists(O_tightRopeCorner)||instance_exists(O_DummyBox)){
-	if(place_meeting(x,y, O_tightRope)||place_meeting(x,y, O_tightRopeCorner)||place_meeting(x,y, O_DummyBox)){
+if(instance_exists(O_tightRope) && instance_exists(O_tightRopeCorner)||instance_exists(O_DummyBox) || instance_exists(O_ConveyorBelt)){
+	if(place_meeting(x,y, O_tightRope)||place_meeting(x,y, O_tightRopeCorner)||place_meeting(x,y, O_DummyBox)|| place_meeting(x,y,O_ConveyorBelt)){
 		onBox = true;
+		if(place_meeting(x,y,O_ConveyorBelt))y-=2;
 	}else{
 		onBox = false;	
 	}
 }
+
 if(!global.falling)if(!global.ControlCannon)if (!global.FreezePlayer && !jumping) {Player_Free()} // player state (add state machine later if needed)
 
 //check if moved (used for animation control)
