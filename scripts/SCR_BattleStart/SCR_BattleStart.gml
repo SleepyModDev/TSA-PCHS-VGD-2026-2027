@@ -1,4 +1,4 @@
-function Battle_Start()
+function Battle_Start(enemy, texts)
 {
 	var plX = O_PlayerOverworld.x;
 	var plY = O_PlayerOverworld.y;
@@ -11,4 +11,6 @@ function Battle_Start()
 	battle.playerY = plY;
 	battle.playerRoom = plRoom;
 	battle.savedPlayer= saved_player;
+	battle.enemy=enemy;
+	battle.enemytext = texts;
 }

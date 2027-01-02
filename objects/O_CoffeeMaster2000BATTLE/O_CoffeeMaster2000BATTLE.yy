@@ -1,16 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"O_EasyDroid",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"O_CoffeeMaster2000BATTLE",
+  "eventList":[],
   "managed":true,
-  "name":"O_EasyDroid",
+  "name":"O_CoffeeMaster2000BATTLE",
   "overriddenProperties":[],
   "parent":{
-    "name":"Enemies",
-    "path":"folders/Objects O_ and Sprites S_/Enemies.yy",
+    "name":"enemies",
+    "path":"folders/Objects O_ and Sprites S_/Battle/enemies.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_CoffeeMaster2000",
-    "path":"sprites/S_CoffeeMaster2000/S_CoffeeMaster2000.yy",
+    "name":"S_CoffeeMaster2000BATTLE",
+    "path":"sprites/S_CoffeeMaster2000BATTLE/S_CoffeeMaster2000BATTLE.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -1,16 +1,16 @@
 {
   "$GMObject":"",
-  "%Name":"O_BattleButton_OLD",
+  "%Name":"O_CoffeeMaster2000",
   "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"O_BattleButton_OLD",
+  "name":"O_CoffeeMaster2000",
   "overriddenProperties":[],
   "parent":{
-    "name":"old",
-    "path":"folders/Objects O_ and Sprites S_/Battle/old.yy",
+    "name":"Enemies",
+    "path":"folders/Objects O_ and Sprites S_/Enemies.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"S_BattleMenuButtons",
-    "path":"sprites/S_BattleMenuButtons/S_BattleMenuButtons.yy",
+    "name":"S_CoffeeMaster2000",
+    "path":"sprites/S_CoffeeMaster2000/S_CoffeeMaster2000.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -144,9 +144,19 @@ function Option_SCR(_Option, _LinkID)
 
 /// @param TextID
 function Create_Textbox(_TextID)
-{
+{	
 	with (instance_create_depth(0, 0, -99, O_Textbox))
 	{
 		Game_Text(_TextID)
+	}
+}
+function Battle_Text(_TextID){
+	if(_TextID == "battle opening text"){
+		with (instance_create_depth(0, 0, -99, O_Textbox)){
+			var b = instance_find(O_Battle,0);
+			Text_SCR(b.enemytext+" confronts you!");
+			Text_SCR("Now what?");
+			b.showButtons = true;
+		}
 	}
 }

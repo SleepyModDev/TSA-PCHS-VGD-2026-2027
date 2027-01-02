@@ -1,1 +1,0 @@
-battleS = false;
